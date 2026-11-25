@@ -18,5 +18,6 @@ scripts/<brand>/         script pendukung (VO, dll.), scripts/shared/ untuk umum
 
 - **Main entry**: `src/index.ts` -> `src/Root.tsx`
 - **Danova Story Budi**: `src/brands/danova-digital/videos/StoryBudiWebsite.tsx` + `story-budi/` (timeline dari `vo.json`)
+- **Danova Story BilaaStore**: `src/brands/danova-digital/videos/StoryBilaaStore.tsx` + `story-bilaastore/` (timeline dari `vo.json`, VO dialog Bila/Danova, safe area di `theme.ts`)
 - **Tivity CostComparison**: `src/brands/tivity/videos/CostComparison/`
 - **Brand <slug>**: `danova-digital` | `tivity` | `bilaastore`

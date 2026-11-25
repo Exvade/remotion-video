@@ -4,6 +4,7 @@ import { Composition, Folder } from "remotion";
 import "./brands/danova-digital/fonts";
 import { StoryBudiWebsite, STORY_BUDI_FRAMES } from "./brands/danova-digital/videos/StoryBudiWebsite";
 import { WebsiteVsNoWebsite } from "./brands/danova-digital/videos/WebsiteVsNoWebsite";
+import { StoryBilaaStore, STORY_BILAASTORE_FRAMES, storyBilaaStoreSchema } from "./brands/danova-digital/videos/StoryBilaaStore";
 
 // ===== Tivity =====
 import { CostComparison } from "./brands/tivity/videos/CostComparison/CostComparison";
@@ -26,6 +27,17 @@ export const RemotionRoot: React.FC = () => {
       <Folder name="Danova-Digital">
         <Composition id="StoryBudiWebsite" component={StoryBudiWebsite} durationInFrames={STORY_BUDI_FRAMES} fps={30} width={1080} height={1920} />
         <Composition id="WebsiteVsNoWebsite" component={WebsiteVsNoWebsite} durationInFrames={645} fps={30} width={1080} height={1920} />
+        {/* Studi kasus BilaaStore (9:16). showSafeArea: true = tampilkan panduan safe area (jangan dirender) */}
+        <Composition
+          id="StoryBilaaStore"
+          component={StoryBilaaStore}
+          schema={storyBilaaStoreSchema}
+          durationInFrames={STORY_BILAASTORE_FRAMES}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ showSafeArea: false }}
+        />
       </Folder>
 
       <Folder name="Tivity">
