@@ -22,8 +22,8 @@ const VBH = 800;
 
 const Sleeve: React.FC<{ d: string; hand: [number, number] }> = ({ d, hand }) => (
   <g>
-    <path d={d} stroke={T.dress} strokeWidth={46} strokeLinecap="round" fill="none" />
-    <circle cx={hand[0]} cy={hand[1]} r={22} fill={T.skin} />
+    <path d={d} stroke={T.dress} strokeWidth={36} strokeLinecap="round" fill="none" />
+    <circle cx={hand[0]} cy={hand[1]} r={19} fill={T.skin} />
   </g>
 );
 
@@ -103,11 +103,11 @@ export const Bila: React.FC<{
     if (pose === "cheer")
       return (
         <>
-          <Sleeve d={`M212 668 Q150 570 ${160 + wave * 0.2} 430`} hand={[160 + wave * 0.2, 420]} />
-          <Sleeve d={`M388 668 Q450 570 ${440 - wave * 0.2} 430`} hand={[440 - wave * 0.2, 420]} />
+          <Sleeve d={`M224 676 Q160 570 ${160 + wave * 0.2} 430`} hand={[160 + wave * 0.2, 420]} />
+          <Sleeve d={`M376 676 Q440 570 ${440 - wave * 0.2} 430`} hand={[440 - wave * 0.2, 420]} />
         </>
       );
-    if (pose === "wave") return <Sleeve d={`M388 668 Q470 590 ${450 + wave} 440`} hand={[450 + wave, 430]} />;
+    if (pose === "wave") return <Sleeve d={`M376 676 Q460 590 ${450 + wave} 440`} hand={[450 + wave, 430]} />;
     return null;
   };
   const front = () => {
@@ -115,14 +115,14 @@ export const Bila: React.FC<{
       return (
         <>
           <PhoneBack />
-          <Sleeve d="M200 800 Q205 724 254 690" hand={[254, 688]} />
-          <Sleeve d="M400 800 Q395 724 346 690" hand={[346, 688]} />
+          <Sleeve d="M216 800 Q218 726 256 690" hand={[254, 688]} />
+          <Sleeve d="M384 800 Q382 726 344 690" hand={[346, 688]} />
           {/* jari yang membungkus sisi HP */}
-          <ellipse cx={248} cy={632} rx={11} ry={20} fill={T.skin} />
-          <ellipse cx={352} cy={622} rx={11} ry={20} fill={T.skin} />
+          <ellipse cx={250} cy={632} rx={11} ry={20} fill={T.skin} />
+          <ellipse cx={350} cy={622} rx={11} ry={20} fill={T.skin} />
         </>
       );
-    if (pose === "think") return <Sleeve d="M420 800 Q470 610 356 470" hand={[354, 466]} />;
+    if (pose === "think") return <Sleeve d="M404 800 Q456 610 356 470" hand={[354, 466]} />;
     return null;
   };
 
@@ -141,32 +141,32 @@ export const Bila: React.FC<{
         </defs>
         <g transform={`translate(0 ${breathe * 0.5})`}>
           {/* badan */}
-          <path d="M156 800 C164 676 214 612 300 612 C386 612 436 676 444 800 Z" fill={T.dress} />
-          <path d="M300 612 C360 612 410 640 430 700 C400 670 360 656 300 656 Z" fill={T.dressDeep} opacity={0.6} />
+          <path d="M190 800 C192 660 214 560 300 556 C386 560 408 660 410 800 Z" fill={T.dress} />
+          <path d="M300 600 C350 602 388 630 402 690 C378 662 346 640 300 640 Z" fill={T.dressDeep} opacity={0.6} />
           {back()}
           <g transform={`translate(0 ${breathe * 0.3 + bob}) rotate(${tilt} 300 320)`}>
             {/* hijab: membungkus kepala, menjuntai menutup dada */}
             <path
-              d="M300 172 C376 172 414 228 414 306 C414 360 406 398 396 426 C416 470 428 518 434 576 C394 604 350 616 300 616 C250 616 206 604 166 576 C172 518 184 470 204 426 C194 398 186 360 186 306 C186 228 224 172 300 172 Z"
+              d="M300 178 C368 178 402 230 402 306 C402 358 396 394 388 420 C400 462 406 510 408 562 C376 586 340 598 300 598 C260 598 224 586 192 562 C194 510 200 462 212 420 C204 394 198 358 198 306 C198 230 232 178 300 178 Z"
               fill={T.hijab}
             />
-            <path d="M208 440 C232 512 262 560 300 580 C254 584 210 574 172 556 C182 512 194 474 208 440 Z" fill={T.hijabDeep} opacity={0.35} />
-            <path d="M392 440 C372 506 346 554 312 578 C350 580 392 572 428 556 C420 514 408 474 392 440 Z" fill={T.hijabDeep} opacity={0.2} />
+            <path d="M216 436 C238 504 266 550 300 566 C260 570 224 560 196 546 C200 506 206 470 216 436 Z" fill={T.hijabDeep} opacity={0.35} />
+            <path d="M384 436 C364 500 340 546 312 564 C344 566 378 558 404 546 C400 506 394 470 384 436 Z" fill={T.hijabDeep} opacity={0.2} />
             <path d="M238 210 C256 188 278 182 300 182" stroke={T.hijabLight} strokeWidth={6} strokeLinecap="round" fill="none" opacity={0.7} />
             {/* bingkai wajah (ciput) */}
-            <ellipse cx={300} cy={316} rx={88} ry={110} fill={T.hijabDeep} />
+            <ellipse cx={300} cy={316} rx={80} ry={108} fill={T.hijabDeep} />
             {/* wajah */}
-            <ellipse cx={300} cy={322} rx={79} ry={101} fill={T.skin} />
-            <path d="M234 382 C246 414 270 423 300 423 C330 423 354 414 366 382 C354 406 330 413 300 413 C270 413 246 406 234 382 Z" fill={T.skinShade} opacity={0.5} />
+            <ellipse cx={300} cy={322} rx={71} ry={99} fill={T.skin} />
+            <path d="M246 386 C258 412 278 420 300 420 C322 420 342 412 354 386 C342 404 322 411 300 411 C278 411 258 404 246 386 Z" fill={T.skinShade} opacity={0.5} />
             {/* hijab di dahi */}
-            <path d="M218 316 C218 248 254 214 300 214 C346 214 382 248 382 316 C360 274 334 260 300 260 C266 260 240 274 218 316 Z" fill={T.hijab} />
-            <path d="M228 302 C250 272 272 262 300 262 C328 262 350 272 372 302" stroke={T.hijabDeep} strokeWidth={3} fill="none" opacity={0.45} />
+            <path d="M226 316 C226 250 258 218 300 218 C342 218 374 250 374 316 C354 276 332 262 300 262 C268 262 246 276 226 316 Z" fill={T.hijab} />
+            <path d="M234 302 C254 272 272 262 300 262 C328 262 346 272 366 302" stroke={T.hijabDeep} strokeWidth={3} fill="none" opacity={0.45} />
             {/* bros */}
-            <circle cx={348} cy={444} r={8} fill={T.amber} />
-            <circle cx={348} cy={444} r={3.5} fill="#FFE3A3" />
+            <circle cx={340} cy={444} r={8} fill={T.amber} />
+            <circle cx={340} cy={444} r={3.5} fill="#FFE3A3" />
             {/* pipi */}
-            <circle cx={246} cy={364} r={14} fill="#F09A9A" opacity={mood === "tired" ? 0.12 : 0.32} />
-            <circle cx={354} cy={364} r={14} fill="#F09A9A" opacity={mood === "tired" ? 0.12 : 0.32} />
+            <circle cx={254} cy={364} r={11} fill="#F09A9A" opacity={mood === "tired" ? 0.12 : 0.32} />
+            <circle cx={346} cy={364} r={11} fill="#F09A9A" opacity={mood === "tired" ? 0.12 : 0.32} />
             {/* alis */}
             <rect x={250} y={286 + bdy} width={36} height={6.5} rx={3.2} fill={T.eye} transform={`rotate(${-brot} 268 ${289 + bdy})`} />
             <rect x={314} y={286 + bdy} width={36} height={6.5} rx={3.2} fill={T.eye} transform={`rotate(${brot} 332 ${289 + bdy})`} />
