@@ -5,6 +5,7 @@ import "./brands/danova-digital/fonts";
 import { StoryBudiWebsite, STORY_BUDI_FRAMES } from "./brands/danova-digital/videos/StoryBudiWebsite";
 import { WebsiteVsNoWebsite } from "./brands/danova-digital/videos/WebsiteVsNoWebsite";
 import { StoryBilaaStore, STORY_BILAASTORE_FRAMES, storyBilaaStoreSchema } from "./brands/danova-digital/videos/StoryBilaaStore";
+import { AiUltron, AI_ULTRON_FRAMES, aiUltronSchema } from "./brands/danova-digital/videos/AiUltron";
 
 // ===== Tivity =====
 import { CostComparison } from "./brands/tivity/videos/CostComparison/CostComparison";
@@ -33,6 +34,17 @@ export const RemotionRoot: React.FC = () => {
           component={StoryBilaaStore}
           schema={storyBilaaStoreSchema}
           durationInFrames={STORY_BILAASTORE_FRAMES}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ showSafeArea: false }}
+        />
+        {/* Konten sharing: AI Jarvis atau Ultron? (9:16). showSafeArea: true = panduan safe area (jangan dirender) */}
+        <Composition
+          id="AiJarvisVsUltron"
+          component={AiUltron}
+          schema={aiUltronSchema}
+          durationInFrames={AI_ULTRON_FRAMES}
           fps={30}
           width={1080}
           height={1920}
