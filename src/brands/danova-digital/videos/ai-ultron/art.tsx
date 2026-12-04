@@ -347,7 +347,7 @@ export const Hand: React.FC<{ skin?: string; sleeve?: string }> = ({ skin = "#E0
 
 export const ART_W = 1080;
 export const ART_H = 1920;
-const Svg: React.FC<{ children: React.ReactNode; bg: string }> = ({ children, bg }) => (
+export const Svg: React.FC<{ children: React.ReactNode; bg: string }> = ({ children, bg }) => (
   <svg width={ART_W} height={ART_H} viewBox={`0 0 ${ART_W} ${ART_H}`} style={{ display: "block" }}>
     <rect width={ART_W} height={ART_H} fill={bg} />
     {children}
@@ -861,7 +861,7 @@ const bld = (i: number, s: number) => {
   return r;
 };
 
-const Skyline: React.FC<{ y: number; n: number; seed: number; hMin: number; hMax: number; c: string; win: number; winC: string; wMin: number; wMax: number; skipMid?: number }> = ({ y, n, seed, hMin, hMax, c, win, winC, wMin, wMax, skipMid = 0 }) => {
+export const Skyline: React.FC<{ y: number; n: number; seed: number; hMin: number; hMax: number; c: string; win: number; winC: string; wMin: number; wMax: number; skipMid?: number }> = ({ y, n, seed, hMin, hMax, c, win, winC, wMin, wMax, skipMid = 0 }) => {
   const out: React.ReactNode[] = [];
   let x = -40;
   let i = 0;

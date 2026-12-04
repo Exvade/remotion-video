@@ -20,5 +20,6 @@ scripts/<brand>/         script pendukung (VO, dll.), scripts/shared/ untuk umum
 - **Danova Story Budi**: `src/brands/danova-digital/videos/StoryBudiWebsite.tsx` + `story-budi/` (timeline dari `vo.json`)
 - **Danova Story BilaaStore**: `src/brands/danova-digital/videos/StoryBilaaStore.tsx` + `story-bilaastore/` (timeline dari `vo.json`, VO dialog Bila/Danova, safe area di `theme.ts`)
 - **Danova AI Jarvis vs Ultron**: `src/brands/danova-digital/videos/AiUltron.tsx` + `ai-ultron/` (timeline dari `vo.json`, VO `scripts/danova-digital/ai-ultron-vo.py`) — v9 ilustrasi flat: `ai-ultron/art.tsx` (set v8 ilustrasi 2D (gambar: scripts/danova-digital/ai-ultron-illustrate.py -> images/ai-ultron/illu) figur vektor + sistem cahaya facet): `ai-ultron/film.tsx` (shot list), `ai-ultron/lens.tsx` (kamera, motion blur, cahaya)
+- **Danova Restoran Pak Joko (fullstack dalam cerita)**: `src/brands/danova-digital/videos/FullstackResto.tsx` + `fullstack-resto/` (theme/vo.json, `cast.tsx` pemeran, `sets.tsx` set + ZONE, `film.tsx` shot list + label twist). Memakai mesin `ai-ultron/lens.tsx` & helper `ai-ultron/art.tsx`. VO `scripts/danova-digital/fullstack-resto-vo.py`, naskah `fullstack-resto-naskah.md`. Composition `FullstackRestoPakJoko`.
 - **Tivity CostComparison**: `src/brands/tivity/videos/CostComparison/`
 - **Brand <slug>**: `danova-digital` | `tivity` | `bilaastore`

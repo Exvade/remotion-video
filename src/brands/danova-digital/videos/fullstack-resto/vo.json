@@ -1,0 +1,530 @@
+[
+  {
+    "id": "01",
+    "scene": "mimpi",
+    "voice": "N",
+    "text": "Ini Pak Joko. Pensiunan tukang parkir di Cikarang, yang tiba-tiba punya mimpi besar.",
+    "frames": 160,
+    "words": [
+      1.2,
+      10.1,
+      14.5,
+      52.7,
+      65.7,
+      72.2,
+      80.7,
+      83.4,
+      107.3,
+      112.7,
+      126.4,
+      133.5,
+      139.7
+    ]
+  },
+  {
+    "id": "02",
+    "scene": "mimpi",
+    "voice": "N",
+    "text": "Bikin restoran paling megah se-Asia Tenggara. Modalnya? Tanya AI.",
+    "frames": 165,
+    "words": [
+      1.2,
+      10.7,
+      23.4,
+      29.8,
+      37.0,
+      47.2,
+      86.4,
+      132.0,
+      146.4
+    ]
+  },
+  {
+    "id": "03",
+    "scene": "mimpi",
+    "voice": "J",
+    "text": "AI, gimana cara bikin restoran?",
+    "frames": 61,
+    "words": [
+      1.2,
+      19.3,
+      28.8,
+      33.3,
+      39.0
+    ]
+  },
+  {
+    "id": "04",
+    "scene": "mimpi",
+    "voice": "A",
+    "text": "Pertama, buat ruang makan yang cantik.",
+    "frames": 97,
+    "words": [
+      1.2,
+      39.1,
+      48.5,
+      56.7,
+      69.6,
+      75.8
+    ]
+  },
+  {
+    "id": "05",
+    "scene": "kacau",
+    "voice": "N",
+    "text": "Maka Pak Joko bikin ruang makan termewah. Lampu kristal, kursi emas, menu sepanjang tiga meter.",
+    "frames": 183,
+    "words": [
+      1.2,
+      9.7,
+      13.5,
+      21.7,
+      29.2,
+      35.3,
+      41.8,
+      81.8,
+      90.3,
+      113.2,
+      120.7,
+      139.4,
+      144.9,
+      157.8,
+      164.0
+    ]
+  },
+  {
+    "id": "06",
+    "scene": "kacau",
+    "voice": "N",
+    "text": "Masalahnya, dia lupa bikin dapur.",
+    "frames": 68,
+    "words": [
+      1.2,
+      30.9,
+      36.7,
+      42.8,
+      48.9
+    ]
+  },
+  {
+    "id": "07",
+    "scene": "kacau",
+    "voice": "N",
+    "text": "Pengunjung pesan nasi goreng. Pak Joko lari ke rumah tetangga, masak di sana, balik lagi naik ojek.",
+    "frames": 181,
+    "words": [
+      1.2,
+      14.2,
+      21.3,
+      27.1,
+      64.4,
+      68.2,
+      74.6,
+      80.4,
+      82.5,
+      87.2,
+      112.1,
+      120.7,
+      123.0,
+      144.5,
+      152.4,
+      158.8,
+      163.6
+    ]
+  },
+  {
+    "id": "08",
+    "scene": "kacau",
+    "voice": "N",
+    "text": "Pelayannya? Burung beo. Pesanan ayam bakar, sampai dapur jadi ayam bakar, bakar, bakar!",
+    "frames": 225,
+    "words": [
+      1.2,
+      47.4,
+      59.0,
+      95.7,
+      104.6,
+      110.4,
+      131.5,
+      140.0,
+      147.9,
+      153.7,
+      159.5,
+      180.2,
+      201.7
+    ]
+  },
+  {
+    "id": "09",
+    "scene": "kacau",
+    "voice": "N",
+    "text": "Bahan makanan disimpan di bawah kasur. Resepnya cuma diingat sama kambing peliharaan.",
+    "frames": 151,
+    "words": [
+      1.2,
+      10.1,
+      21.0,
+      33.2,
+      35.3,
+      42.5,
+      80.5,
+      95.5,
+      102.0,
+      111.2,
+      118.0,
+      126.2
+    ]
+  },
+  {
+    "id": "10",
+    "scene": "kacau",
+    "voice": "N",
+    "text": "Pintu gudang nggak dikunci. Kucing tetangga tiap malam ambil ikan, sambil bawa temen.",
+    "frames": 154,
+    "words": [
+      1.2,
+      11.1,
+      19.6,
+      23.7,
+      64.7,
+      72.9,
+      82.8,
+      88.2,
+      94.0,
+      100.5,
+      120.6,
+      130.8,
+      136.0
+    ]
+  },
+  {
+    "id": "11",
+    "scene": "kacau",
+    "voice": "N",
+    "text": "Restorannya dibangun di tanah sewaan, yang ternyata lapangan futsal. Tiap Sabtu, digusur.",
+    "frames": 182,
+    "words": [
+      1.2,
+      17.6,
+      28.5,
+      30.5,
+      36.7,
+      61.9,
+      67.0,
+      77.6,
+      86.8,
+      125.5,
+      132.3,
+      154.8
+    ]
+  },
+  {
+    "id": "12",
+    "scene": "kacau",
+    "voice": "N",
+    "text": "Papan namanya ditulis tangan, alamatnya salah. Ojek online nyasar ke kuburan.",
+    "frames": 152,
+    "words": [
+      1.2,
+      9.4,
+      17.9,
+      27.1,
+      48.6,
+      61.5,
+      98.6,
+      108.8,
+      117.3,
+      126.9,
+      129.3
+    ]
+  },
+  {
+    "id": "13",
+    "scene": "kacau",
+    "voice": "N",
+    "text": "Pengunjung datang, kagum, lalu pulang. Kelaparan.",
+    "frames": 131,
+    "words": [
+      1.2,
+      13.1,
+      35.6,
+      57.8,
+      65.3,
+      102.0
+    ]
+  },
+  {
+    "id": "14",
+    "scene": "tolong",
+    "voice": "N",
+    "text": "Pak Joko pusing. Sampai ada yang bilang, Pak, ada kok yang jual jasa buat ngurusin semua ini.",
+    "frames": 174,
+    "words": [
+      1.2,
+      8.7,
+      15.9,
+      53.8,
+      63.7,
+      68.2,
+      71.9,
+      92.0,
+      109.4,
+      114.9,
+      118.3,
+      122.0,
+      128.2,
+      135.3,
+      140.4,
+      150.0,
+      156.5
+    ]
+  },
+  {
+    "id": "15",
+    "scene": "tolong",
+    "voice": "N",
+    "text": "Datanglah tim yang beresin satu per satu. Dapur dibangun, koki dilatih, pelayan diganti manusia.",
+    "frames": 189,
+    "words": [
+      1.2,
+      14.8,
+      20.3,
+      24.0,
+      32.6,
+      39.7,
+      42.8,
+      80.2,
+      90.0,
+      114.9,
+      121.1,
+      144.2,
+      154.1,
+      164.4
+    ]
+  },
+  {
+    "id": "16",
+    "scene": "tolong",
+    "voice": "N",
+    "text": "Gudang dirapikan, resep dicatat, pintu dikunci, tanah dibeli resmi, papan nama dipasang yang benar.",
+    "frames": 184,
+    "words": [
+      1.2,
+      10.4,
+      37.0,
+      45.5,
+      68.7,
+      75.5,
+      100.7,
+      108.2,
+      115.7,
+      136.9,
+      144.7,
+      150.9,
+      161.8,
+      165.9
+    ]
+  },
+  {
+    "id": "17",
+    "scene": "tolong",
+    "voice": "N",
+    "text": "Sekarang pesanan masuk, dimasak, diantar. Cepat, rapi, aman. Pengunjung pulang kenyang.",
+    "frames": 234,
+    "words": [
+      1.2,
+      12.5,
+      21.3,
+      40.1,
+      63.2,
+      106.4,
+      129.9,
+      152.4,
+      191.4,
+      206.4,
+      213.2
+    ]
+  },
+  {
+    "id": "18",
+    "scene": "twist",
+    "voice": "N",
+    "text": "Nah. Restoran itu, sebenarnya, adalah website.",
+    "frames": 132,
+    "words": [
+      1.2,
+      41.3,
+      54.2,
+      73.6,
+      101.3,
+      111.1
+    ]
+  },
+  {
+    "id": "19",
+    "scene": "twist",
+    "voice": "N",
+    "text": "Ruang makan yang cantik itu frontend. Semua yang dilihat dan diklik pengunjung.",
+    "frames": 138,
+    "words": [
+      1.2,
+      9.4,
+      17.2,
+      21.3,
+      28.8,
+      34.6,
+      75.3,
+      84.9,
+      88.9,
+      100.5,
+      105.7,
+      113.5
+    ]
+  },
+  {
+    "id": "20",
+    "scene": "twist",
+    "voice": "N",
+    "text": "Dapur dan kokinya itu backend. Tempat semua pesanan diproses.",
+    "frames": 123,
+    "words": [
+      1.2,
+      13.1,
+      18.2,
+      27.1,
+      32.2,
+      71.3,
+      80.1,
+      86.9,
+      97.5
+    ]
+  },
+  {
+    "id": "21",
+    "scene": "twist",
+    "voice": "N",
+    "text": "Pelayan yang bolak-balik itu API. Yang nyambungin depan dan belakang.",
+    "frames": 123,
+    "words": [
+      1.2,
+      12.8,
+      16.2,
+      28.1,
+      33.6,
+      70.0,
+      76.8,
+      87.7,
+      96.6,
+      101.0
+    ]
+  },
+  {
+    "id": "22",
+    "scene": "twist",
+    "voice": "N",
+    "text": "Gudang dan buku resep itu database. Kunci pintunya, keamanan. Tanahnya server, papan namanya domain.",
+    "frames": 226,
+    "words": [
+      1.2,
+      13.5,
+      17.6,
+      23.0,
+      29.8,
+      36.0,
+      77.8,
+      85.9,
+      111.5,
+      153.8,
+      164.0,
+      187.2,
+      195.0,
+      204.2
+    ]
+  },
+  {
+    "id": "23",
+    "scene": "twist",
+    "voice": "N",
+    "text": "Kalau semuanya dikerjain dari depan sampai belakang, itu namanya fullstack.",
+    "frames": 107,
+    "words": [
+      1.2,
+      6.3,
+      16.9,
+      29.5,
+      33.6,
+      40.7,
+      48.2,
+      70.7,
+      77.2,
+      86.1
+    ]
+  },
+  {
+    "id": "24",
+    "scene": "twist",
+    "voice": "N",
+    "text": "Website cantik tanpa backend, ya sama kayak restoran Pak Joko. Keren, tapi bikin lapar.",
+    "frames": 172,
+    "words": [
+      1.2,
+      13.1,
+      21.7,
+      28.1,
+      50.3,
+      54.0,
+      60.5,
+      66.0,
+      76.5,
+      80.0,
+      117.0,
+      137.4,
+      144.9,
+      151.4
+    ]
+  },
+  {
+    "id": "25",
+    "scene": "cta",
+    "voice": "N",
+    "text": "Mau restoran digitalmu jalan dari depan sampai dapur? Danova Digital bantu urus semuanya.",
+    "frames": 160,
+    "words": [
+      1.2,
+      9.0,
+      20.6,
+      33.6,
+      42.8,
+      46.9,
+      54.7,
+      61.9,
+      98.2,
+      110.2,
+      122.4,
+      131.0,
+      136.4
+    ]
+  },
+  {
+    "id": "26",
+    "scene": "cta",
+    "voice": "N",
+    "text": "Komen, bagian mana dari restoran Pak Joko yang paling mirip website kamu sekarang?",
+    "frames": 117,
+    "words": [
+      1.2,
+      23.0,
+      32.2,
+      38.4,
+      42.8,
+      52.7,
+      56.4,
+      65.3,
+      69.4,
+      74.8,
+      81.0,
+      91.5,
+      96.3
+    ]
+  }
+]

@@ -6,6 +6,7 @@ import { StoryBudiWebsite, STORY_BUDI_FRAMES } from "./brands/danova-digital/vid
 import { WebsiteVsNoWebsite } from "./brands/danova-digital/videos/WebsiteVsNoWebsite";
 import { StoryBilaaStore, STORY_BILAASTORE_FRAMES, storyBilaaStoreSchema } from "./brands/danova-digital/videos/StoryBilaaStore";
 import { AiUltron, AI_ULTRON_FRAMES, aiUltronSchema } from "./brands/danova-digital/videos/AiUltron";
+import { FullstackResto, FULLSTACK_RESTO_FRAMES, fullstackRestoSchema } from "./brands/danova-digital/videos/FullstackResto";
 
 // ===== Tivity =====
 import { CostComparison } from "./brands/tivity/videos/CostComparison/CostComparison";
@@ -45,6 +46,17 @@ export const RemotionRoot: React.FC = () => {
           component={AiUltron}
           schema={aiUltronSchema}
           durationInFrames={AI_ULTRON_FRAMES}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ showSafeArea: false }}
+        />
+        {/* Cerita: Restoran Pak Joko = fullstack website (9:16) */}
+        <Composition
+          id="FullstackRestoPakJoko"
+          component={FullstackResto}
+          schema={fullstackRestoSchema}
+          durationInFrames={FULLSTACK_RESTO_FRAMES}
           fps={30}
           width={1080}
           height={1920}
