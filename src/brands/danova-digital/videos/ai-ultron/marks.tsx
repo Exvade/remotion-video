@@ -4,9 +4,8 @@ import { brandFile } from "../../../../shared/assets";
 import { FONTS } from "../../fonts";
 import { SAFE, clamp } from "./theme";
 
-// Logo ASLI Danova (dari danova-design/assets/logo): wordmark putih untuk latar gelap, favicon "D" biru.
+// Logo ASLI Danova (dari danova-design/assets/logo): wordmark putih untuk latar gelap.
 export const LOGO_WHITE = brandFile("danova-digital", "logo/DanovaWhite.png");
-export const LOGO_FAVICON = brandFile("danova-digital", "logo/DanovaFavicon.png");
 export const SITE = "www.danovadigital.com";
 const WORDMARK_RATIO = 2529 / 524;
 
@@ -26,11 +25,3 @@ export const Header: React.FC = () => {
     </div>
   );
 };
-
-/** Watermark bawah-tengah: favicon asli, kecil, opacity 50%. */
-export const Watermark: React.FC = () => (
-  <Img src={LOGO_FAVICON} style={{ position: "absolute", bottom: 40, left: 540 - 20, width: 40, height: 40, borderRadius: 10, opacity: 0.5 }} />
-);
-
-/** Logo penutup (CTA): wordmark asli. */
-export const CtaLogo: React.FC<{ height?: number }> = ({ height = 96 }) => <Img src={LOGO_WHITE} style={{ height, width: height * WORDMARK_RATIO }} />;
